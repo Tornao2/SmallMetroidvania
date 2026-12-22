@@ -1,19 +1,32 @@
-To play the game install the ReadyProgram folder.
+# Small Metroidvania
 
-Description:
+A 2D platformer inspired by the metroidvania genre, developed in C++ using the raylib graphics library. The project features a custom gameplay system, a campaign with interconnected levels and a built-in level editor.
 
-It has windowed(1280x720) and fullscreen stretched mode.
+## Features
 
-It has inbuilt editor(free-form, not grid based) with the posibility of quick testing by entering test mode - number buttons give you certain items from the game and you can press left click to teleport the player(items will be reset)
+- **Platforming Mechanics** - Character movement, jumping, double jumping, dashing and collision detection.
+- **Ability System** - Collect abilities and items that unlock new movement options and allow access to previously unavailable areas.
+- **Interactive Environment** - Levels contain different types of walls, water, damage zones, launch pads and gravity-altering obstacles.
+- **Campaign Mode** - Explore interconnected levels, collect abilities and progress through the campaign.
+- **Progress Saving** - Save campaign progress, including the current position, collected abilities and elapsed time.
+- **Level Editor** - Create custom levels by placing and editing objects, defining spawn points and configuring interactive elements.
+- **Test Mode** - Test custom levels directly in the application and quickly grant the player selected abilities.
+- **Game Settings** - Switch between windowed and fullscreen modes and adjust sound volume.
+- **Audio** - Sound effects for gameplay actions and menu interactions.
 
-It has inbuilt reseting campaign progress. Theoritically you can build your own campaign, the naming structure for levels is xy - with x being the row and y the column. Tested map is put into the Test folder. You can also use the announcing system by writing so in the txt file with the map: "98 Example message". Minimap in menu is hardcoded to be 5x7, so it can't be changed, you can only change how each map cell looks by replacing the png. 
+## Level Editor
 
-left/right arrow - move left/right
+The application includes a free-form level editor that does not rely on a fixed grid. It allows users to:
 
-space/up arrow - jump and double jump(when you have the item)
+- Place walls, damage zones, water, launch pads and gravity-altering obstacles.
+- Add items and player spawn points.
+- Change object properties, including wall types and object rotation.
+- Remove placed objects.
+- Save custom levels and test them in the game.
 
-r - respawn
+## Technologies
 
-shift - dash(when you have the item)
-
-e - turn on/off certain walls(when you have the item)
+- C++
+- raylib 5.0
+- Visual Studio
+- NuGet
